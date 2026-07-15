@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hardcore AI Coach</title>
+    
+    <!-- Подключаем стили -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- Иконки Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>💀 Hardcore AI Coach</h1>
+    <p style="margin-top: 10px;">Выбирай пытку. Получай результат.</p>
+</header>
+
+<div class="container">
+    <div id="menu-grid" class="menu-grid"></div>
+    
+    <div id="resultBox" class="output-box">Нажми на любую карту выше, чтобы получить свою программу...</div>
+    
+    <div style="margin-top: 20px; text-align: center;">
+        <button class="speak-btn" id="speakBtn" onclick="toggleSpeech()"><i class="fas fa-volume-up"></i> 🔊 Озвучить</button>
+        <button class="reset-btn" onclick="clearOutput()"><i class="fas fa-trash"></i> Очистить / Выбрать другое</button>
+    </div>
+
+    <button class="glossary-toggle" onclick="toggleGlossary()">❓ Что это значит?</button>
+    <div id="glossaryBox" class="glossary-content"></div>
+</div>
+
+<!-- Подключаем логику В САМОМ КОНЦЕ тела -->
+<script src="script.js"></script>
+</body>
+</html>
